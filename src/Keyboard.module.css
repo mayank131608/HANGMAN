@@ -1,0 +1,20 @@
+.btn {
+  width: 100%;
+  border: 2px solid black;
+  background: none;
+  aspect-ratio: 1/1;
+  font-size: clamp(1rem, 4vw, 2rem);
+  padding: 0.3rem;
+  font-weight: bold;
+  cursor: pointer;
+  color: black;
+}
+
+.btn.active {
+  background-color: lightgreen;
+}
+
+.btn.inactive {
+  background-color: lightcoral;
+  opacity: 0.6;
+}
