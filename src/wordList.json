@@ -1,3 +1,26 @@
 [
-  "sleep"
+  "cat","dog","sun","moon","star","book","pen","cup","hat","ball",
+  "tree","fish","bird","milk","food","home","door","road","hand","foot",
+  "eye","ear","nose","face","name","game","play","run","walk","jump",
+  "sit","stand","look","see","hear","talk","say","tell","give","take",
+  "make","come","go","help","keep","open","close","start","stop","read",
+  "write","learn","teach","think","know","find","call","work","live","love",
+  "like","want","need","feel","try","use","move","turn","bring","carry",
+  "hold","cut","break","build","draw","clean","wash","cook","drive","ride",
+  "buy","sell","pay","wait","watch","listen","smile","laugh","cry","sleep",
+  "apple","grape","mango","peach","berry","lemon","melon","cherry",
+  "table","chair","couch","shelf","floor","glass","plate","spoon",
+  "river","ocean","beach","mount","valley","forest","desert","island",
+  "pencil","marker","eraser","paper","notebook","folder","ruler",
+  "circle","square","triangle","figure","number","vector",
+  "golden","silver","bronze","copper","metal","stone",
+  "friend","family","people","person","member","parent",
+  "doctor","lawyer","teacher","artist","driver","worker",
+  "travel","journey","flight","ticket","luggage","hotel",
+  "random","simple","medium","harder","easier","better",
+  "system","design","module","object","method","coding",
+  "button","screen","window","cursor","typing","signal",
+  "energy","power","charge","voltage","current","circuit",
+  "planet","galaxy","rocket","launch","orbit","cosmic",
+  "danger","safety","secure","protect","attack","defend"
 ]
